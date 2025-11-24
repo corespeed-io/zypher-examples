@@ -1,6 +1,7 @@
 {
   "tasks": {
-    "dev": "deno run --watch main.ts"
+    "dev": "deno run --watch main.ts",
+    "start": "deno run -A main.ts"
   },
   "imports": {
     "@corespeed/zypher": "jsr:@corespeed/zypher@^0.2.1",
