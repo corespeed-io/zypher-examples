@@ -1,6 +1,14 @@
-# Zypher Agent Examples
+# DEPRECATED
 
-Simple examples demonstrating how to use [Zypher](https://github.com/CoreSpeed/zypher) agents.
+This repository has been deprecated. Examples have been moved to the main Zypher Agent monorepo:
+
+**New location:** https://github.com/corespeed-io/zypher-agent/tree/main/examples
+
+---
+
+# (Archived) Zypher Agent Examples
+
+Simple examples demonstrating how to use [Zypher](https://github.com/corespeed-io/zypher-agent) agents.
 
 ## Examples
 
